@@ -46,13 +46,13 @@ Examples for both files can be found [here](https://github.com/weisJ/darklaf/tre
 
 You can overwrite whether you wan't to use the custom decorations (if supported on the given platform) by overwriting ````useCustomDecorations()````.
 ````isDark()```` determines whether the dark or light icon set should be used.
- Of course you can load your own icons (see below on how to. Also look at [Icons](Todo))
+ Of course you can load your own icons (see below on how to. Also look at [Icons](https://github.com/weisJ/darklaf/wiki/Icons))
 
 ## *_defaults.properties
 In this file all the default values that are used throughout the UI can be set. Each ui-class has it's own properties file (see [here]https://github.com/weisJ/darklaf/tree/master/src/main/resources/com/weis/darklaf/properties/ui).
 Almost all of these values reference a value from the default properties (inidcated by a ````%```` prefix).
 
-You will notice that all keys in ````*_defaults.properties```` also start with ````%````. This is not strictly necessary but helps the property parser to understand that this value is not a value that needs to be instantiated. (see [how values are parsed](Todo)).
+You will notice that all keys in ````*_defaults.properties```` also start with ````%````. This is not strictly necessary but helps the property parser to understand that this value is not a value that needs to be instantiated. (see [how values are parsed](https://github.com/weisJ/darklaf/wiki/Property-Parsing)).
 
 For a simple change of color changing this file will be completely sufficient. However if you wish to have more fine grained control you can change individual values during one of the separate property loading phases. Each phase is housed in it's own method inside the ````Theme```` class.
 
