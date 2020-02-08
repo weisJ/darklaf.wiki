@@ -28,6 +28,8 @@ Some custom components that are available.
 
 ## JTabFrame
 
+## NumberedTextComponent
+
 ## 'ToolTip API'
 
 ## Border Factory
