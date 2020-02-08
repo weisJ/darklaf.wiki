@@ -24,8 +24,13 @@ public class MyCustomTheme extends Theme {
     }
 
     @Override
-    public boolean isDark() {
+    public boolean useDarkIcons() {
         return true;
+    }
+
+    @Override
+    protected IconTheme getPresetIconTheme() {
+        return IconTheme.NONE;
     }
 }
 ````
@@ -37,6 +42,7 @@ my
         ├── MyCustomTheme.java
         └── resources
             ├── MyCustomTheme_defaults.properties
+            ├── MyCustomTheme_icons.properties
             └── MyCustomTheme_styleSheet.css
 ````
 So whats going on here? The ````getName()```` function gives the name of the theme used as a prefix to load the property files during setup.
@@ -45,7 +51,8 @@ The two files ````MyCustomTheme_defaults.properties```` and ````MyCustomTheme_st
 Examples for both files can be found [here](https://github.com/weisJ/darklaf/tree/master/src/main/resources/com/weis/darklaf/theme/darcula).
 
 You can overwrite whether you wan't to use the custom decorations (if supported on the given platform) by overwriting ````useCustomDecorations()````.
-````isDark()```` determines whether the dark or light icon set should be used.
+````useDarkIcons()```` determines whether the dark or light icon should be used when given an ````UIAwareIcon````.
+You can use one of the already definite icons sets (dark/light) by returning ````IconTheme.DARK```` or ````IconTheme.LIGHT```` in ````getPresetIconTheme()````. If you return ````IconTheme.NONE```` you need to load a seperate file with the icon colors.
  Of course you can load your own icons (see below on how to. Also look at [Icons](https://github.com/weisJ/darklaf/wiki/Icons))
 
 ## *_defaults.properties
@@ -55,6 +62,9 @@ Almost all of these values reference a value from the default properties (inidca
 You will notice that all keys in ````*_defaults.properties```` also start with ````%````. This is not strictly necessary but helps the property parser to understand that this value is not a value that needs to be instantiated. (see [how values are parsed](https://github.com/weisJ/darklaf/wiki/Property-Parsing)).
 
 For a simple change of color changing this file will be completely sufficient. However if you wish to have more fine grained control you can change individual values during one of the separate property loading phases. Each phase is housed in it's own method inside the ````Theme```` class.
+
+## *_icons.properties
+This file specifies the colors used for icons.
 
 ### 1. Phase: ````beforeInstall()````
  This method is called when the Laf instance is created. In the default i 
@@ -75,5 +85,8 @@ The globals do **not** overwrite values that are loaded in subsequent phases.
  This phase loads all properties needed for the ui classes to function correctly and tells swing to use the correct ui classes.
 If you wan't to load custom values during this phase you **must** call ````super.loadUIProperties()```` or otherwise the look and feel will be broken.
 
-### 5. Phase ````loadPlatformProperties()````
+### 5. Phase ````loadIconProperties()````
+ During this phase the file ````<theme>_icons.propertis```` is loaded, or one of the pre-set files if given.
+
+### 6. Phase ````loadPlatformProperties()````
  In the last phase platform specific defaults can be loaded.
