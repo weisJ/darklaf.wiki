@@ -23,10 +23,20 @@ See more under [Theming](https://github.com/weisJ/darklaf/wiki/Theming).
 Some custom components that are available.
 
 ## TriStateCheckBox
+![](https://raw.githubusercontent.com/weisJ/darklaf/master/img/tristate.gif)
 
-## OverlayScronnPane
+A checkbox with an indeterminate state.
+
+## OverlayScrollPane
+![](https://raw.githubusercontent.com/weisJ/darklaf/master/img/overlayScrollPane.gif)
+
+ScrollPane that displays the scrollbars overlaid above the content.
 
 ## JTabFrame
+![](https://raw.githubusercontent.com/weisJ/darklaf/master/img/tabFrame.gif)
+
+TabbedPane like frame around given content pane. Plain component popups and tabbed poups are available.
+The tabs can be moved using DnD.
 
 ## NumberedTextComponent
 
