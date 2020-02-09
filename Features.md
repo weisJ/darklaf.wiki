@@ -40,10 +40,10 @@ The tabs can be moved using DnD.
 ![](https://raw.githubusercontent.com/weisJ/darklaf/master/img/tabFrame.gif)
 
 ## ClosableTabbedPane
-//Todo
+A JTabbedPane with tabs that can be closed using a button in the tab component.
 
 ## SearchTextField & SearchTextFieldWithHistory
-//Todo
+Textfields with search field aesthetics (see below). The search field with history has a popup with the last search terms.
 
 ## NumberedTextComponent
 Decorator component that adds line numbers and current line highlighting to your text component.
