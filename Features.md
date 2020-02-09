@@ -17,7 +17,7 @@ Darcula Theme | IntelliJ Theme
 :-------------------------:|:-------------------------:
 Solarized Dark Theme | Solarized Light Theme
 
-The LaF can be fully customized through property files. To change the colour scheme only one property file needs to be created in addition to the theme class.
+The LaF can be fully customized through property files. To change the color scheme only one property file needs to be created in addition to the theme class.
 See more under [Theming](https://github.com/weisJ/darklaf/wiki/Theming).
 
 # Custom components
@@ -112,23 +112,72 @@ You can try out all combinations of modifiers in the demo classes.
 | Slider.instantScrollEnabled |   boolean  | Instead of incrementing towards the mouse position, when clicked on the track the slider immediately takes on the value at the mouse location.                                                                |
 | Slider.volume.showIcon      |   boolean  | If ````Slider.variant == volume```` a speaker icon is painted next to the slider representing the current level. If the speaker is clicked the 'volume' is muted. Clicking again restores the previous level. |
 
+![Volume slider variant](https://raw.githubusercontent.com/weisJ/darklaf/master/img/volumeSlider.gif)
 
-
-## SplitPane
-
-## TabbedPane
-
-## Table
-
-## List
-
-## Tree
+## TextComponent
+| Propety                         | Value type | 	Usage                                                                                    |
+|---------------------------------|:----------:|------------------------------------------------------------------------------------------|
+| JTextComponent.roundedSelection | boolean    | If enabled the selection highlight will have rounded corners. This is enabled by default |
 
 ## TextField
+| Propety                        | Value type | 	Usage                                                                                                                                                     |
+|--------------------------------|:----------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| JTextField.variant             | String     | <ul> <li>search: Search box visual style. Includes a button to delete the query.</li> <li>Any other value will behave as if  null is given.</li> </ul>    |
+| JTextField.Search.FindPopup    | JPopupMenu | If ````JTextField.variant == search```` the popup is activated by pressing the now visible visual cue.                                                    |
+| JTextField.Search.noBorderRing | boolean    | If enabled and the ````JTextField.variant == search```` no border is painted.                                                                             |
+| JTextField.isCellEditor        | boolean    | Signals that the TextField is used as a table cell editor. Changes border and insets to align accordingly.                                                |
+| JTextField.hasError            | boolean    | If true the border and focus ring is painted red.                                                                                                         |
+| JTextField.alternativeArc      | boolean    | Chooses the alternative arc size. This may result in a bigger or smaller arc size based on the other properties and how the theme specifies these values. |
+
+![TextField with search and with searchpopup enabled](https://raw.githubusercontent.com/weisJ/darklaf/master/img/searchField.png)
+
 
 ## PasswordField
+| Propety            | Value type | 	Usage                                                                                    |
+|--------------------|:----------:|------------------------------------------------------------------------------------------|
+| PasswordField.view | boolean    | If enabled an eye icon is painted which, when pressed, shows the password in plain text. |
 
-## Text selection
+![PasswordField](https://raw.githubusercontent.com/weisJ/darklaf/master/img/passwordField.gif)
+
+## SplitPane
+| Propety          | Value type | 	Usage                                                                                                                                            |
+|------------------|:----------:|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| JSplitPane.style | String     | <ul> <li>volume: Gives an alternative volume visual for the slider.</li> <li>Any other value will behave as if ````null```` is given.</li> </ul> |
+
+## TabbedPane
+| Propety                         | Value type | 	Usage                                                                                                                          |
+|---------------------------------|:----------:|--------------------------------------------------------------------------------------------------------------------------------|
+| JTabbedPane.dndEnabled          | boolean    | Enabled DnD support for TabbedPanes. Tabs can be moved between any TabPanes.                                                   |
+| JTabbedPane.showNewTabButton    | boolean    | If enabled shows a floating button next to the tabs. Any action can be assigned but the intended use is for creating new tabs. |
+| JTabbedPane.newTabAction        | Action     | The action executed when the new tab button is pressed.                                                                        |
+| TabbedPane.maxPopupHeight       | int        | Overwrites the default height (given by the theme) of the popup for hidden tabs.                                               |
+| JTabbedPane.northComponent      | Component  | Component placed north of the content pane.                                                                                    |
+| JTabbedPane.southComponent      | Component  | Component placed south of the content pane.                                                                                    |
+| JTabbedPane.eastComponent       | Component  | Component placed east of the content pane.                                                                                     |
+| JTabbedPane.westComponent       | Component  | Component placed west of the content pane.                                                                                     |
+| JTabbedPane.trailingComponent   | Component  | Component placed at the right/bottom side of the tab area.                                                                     |
+| JTabbedPane.leadingComponent    | Component  | Component placed at the left/top side of the tab area.                                                                         |
+| JTabbedPane.tabAreaInsets       | Insets     | Insets for the tab area.                                                                                                       |
+| JTabbedPane.contentBorderInsets | Insets     | Insets for the content area.                                                                                                   |
+
+## Table
+| Propety                        | Value type | 	Usage                                                                                                                                                                                                                                             |
+|--------------------------------|:----------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| JTable.alternateRowColor       | boolean    | If enabled the table will alternate between two colors for the rows.                                                                                                                                                                              |
+| JTable.renderBooleanAsCheckBox | boolean    | If enabled the table will try to render boolean values using a CheckBox or RadioButton.                                                                                                                                                           |
+| JTable.booleanRenderType       | String     | <ul> <li>radioButton: A RadioButton is used for boolean rendering/editing.</li> <li>checkBox: A CheckBox is used for boolean rendering/editing.</li> <li>Any other value or ````null```` will behave as if ````checkBox````(this can be overwritten by a theme) is given.</li>  </ul> |
+
+## List
+| Propety                 | Value type | 	Usage                                                                |
+|-------------------------|:----------:|----------------------------------------------------------------------|
+| JList.alternateRowColor | boolean    | If enabled the list will alternate between two colors for the items. |
+
+## Tree
+| Propety                       | Value type | 	Usage                                                                                                                                                                                                                                                                                  |
+|-------------------------------|:----------:|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| JTree.alternateRowColor       | boolean    | If enabled the tree will alternate between two colors for the items.                                                                                                                                                                                                                   |
+| JTree.renderBooleanAsCheckBox | boolean    | If enabled the table will try to render boolean values using a CheckBox or RadioButton.                                                                                                                                                                                                |
+| JTree.booleanRenderType       | String     | <ul> <li>radioButton: A RadioButton is used for boolean rendering/editing.</li>  <li>checkBox: A CheckBox is used for boolean rendering/editing.</li> <li>Any other value or ````null```` will behave as if ````checkBox````(this can be overwritten by a theme) is given.</li>  </ul> |
 
 
 
