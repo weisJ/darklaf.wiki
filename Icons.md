@@ -31,8 +31,8 @@ You have to comply the whole folder structure (at this point).
 UI aware icons will automatically adjust depending on the theme settings (see [Theme](https://github.com/weisJ/darklaf/wiki/Theming)).
 If you declare the ````[dual]```` tag instead the opposite icon will be used instead.
 
-# Patched Icons
-If you add the ````[patch]```` at the end of your icon path when loaded the icon will be altered to conform any ui property specific color values.
+# Themed Icons
+If you add the ````[themed]```` at the end of your icon path when loaded the icon will be altered to conform any ui property specific color values.
 This is best shown by an example:
 ````svg
 <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19">
