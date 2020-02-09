@@ -182,7 +182,7 @@ You can try out all combinations of modifiers in the demo classes.
 |-------------------------------|:----------:|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | JTree.alternateRowColor       | boolean    | If enabled the tree will alternate between two colors for the items.                                                                                                                                                                                                                   |
 | JTree.renderBooleanAsCheckBox | boolean    | If enabled the table will try to render boolean values using a CheckBox or RadioButton.                                                                                                                                                                                                |
+| JTree.lineStyle | String | <ul><li>Dashed: A dashed line is used to connect tree nodes.</li><li>Line: A dashed line is used to connect tree nodes. (default)</li><li>None: No line is painted</li><li>No value or null behaves as if ````None```` is given.</li></ul>
 | JTree.booleanRenderType       | String     | <ul> <li>radioButton: A RadioButton is used for boolean rendering/editing.</li>  <li>checkBox: A CheckBox is used for boolean rendering/editing.</li> <li>Any other value or ````null```` will behave as if ````checkBox````(this can be overwritten by a theme) is given.</li>  </ul> |
-
 
 
