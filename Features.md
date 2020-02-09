@@ -39,6 +39,12 @@ The tabs can be moved using DnD.
 
 ![](https://raw.githubusercontent.com/weisJ/darklaf/master/img/tabFrame.gif)
 
+## ClosableTabbedPane
+//Todo
+
+## SearchTextField & SearchTextFieldWithHistory
+//Todo
+
 ## NumberedTextComponent
 Decorator component that adds line numbers and current line highlighting to your text component.
 
@@ -50,7 +56,6 @@ Using the ````ToolTipContext```` one has control over:
 - at which `compass direction` the tooltip is displayed.
 - whether the tooltip is aligned inside or outside the targeted component.
 - whether the tooltip should use follow the mouse (i.e. is anchored to in the y-coordinate but uses the x-coordinate of mouse)
-
 You can still get ordinary tooltips by setting ````ToolTipContext#setToolTipStyle````.
 
 ![](https://raw.githubusercontent.com/weisJ/darklaf/master/img/toolTip.gif)
