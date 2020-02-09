@@ -4,7 +4,7 @@ This is a (currently incomplete) list of specific features of this LaF.
 On windows the native window decorations are overwritten by a custom title bar, which still replicated the look of the native window buttons to blend into the operating system.
 
 In contrast to simply setting
-````frame.setUndeocorated(true)```` native window snapping, taskbar preview and other features which decorated frames profit from are still available.
+````frame.setUndeocorated(true)```` native window snapping, taskbar preview and other features, which decorated frames profit from, are still available.
 
 ![Aero snap on windows](https://raw.githubusercontent.com/weisJ/darklaf/master/img/expand.gif)
 
