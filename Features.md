@@ -145,7 +145,12 @@ You can try out all combinations of modifiers in the demo classes.
 ![PasswordField](https://raw.githubusercontent.com/weisJ/darklaf/master/img/passwordField.gif)
 
 ## ProgressBar
-Todo
+| Propety             | Value type | 	Usage                                                                                                            |
+|---------------------|:----------:|------------------------------------------------------------------------------------------------------------------|
+| JProgressBar.failed |   boolean  | If enabled the progress bar takes on a red color. (this has higher precedence than ````JProgressBar.passed````.) |
+| JProgressBar.passed |   boolean  | If enabled the progress bar takes on a green color.                                                              |
+
+![](https://raw.githubusercontent.com/weisJ/darklaf/master/img/progressBar.gif)
 
 ## SplitPane
 | Propety          | Value type | 	Usage                                                                                                                                            |
