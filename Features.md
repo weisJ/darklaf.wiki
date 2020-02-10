@@ -144,6 +144,9 @@ You can try out all combinations of modifiers in the demo classes.
 
 ![PasswordField](https://raw.githubusercontent.com/weisJ/darklaf/master/img/passwordField.gif)
 
+## ProgressBar
+Todo
+
 ## SplitPane
 | Propety          | Value type | 	Usage                                                                                                                                            |
 |------------------|:----------:|--------------------------------------------------------------------------------------------------------------------------------------------------|
