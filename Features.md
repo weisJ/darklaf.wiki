@@ -51,7 +51,7 @@ Decorator component that adds line numbers and current line highlighting to your
 ![](https://raw.githubusercontent.com/weisJ/darklaf/master/img/numberingPane.gif)
 
 ## 'ToolTip API'
-Baloon tooltips with fully customizable tooltip position.
+Balloon tooltips with fully customizable tooltip position.
 Using the ````ToolTipContext```` one has control over:
 - at which `compass direction` the tooltip is displayed.
 - whether the tooltip is aligned inside or outside the targeted component.
@@ -75,7 +75,7 @@ Some components enjoy alternative visual styles or behaviour.
 You can try out all combinations of modifiers in the demo classes.
 
 ## Button
-| Propety                | Value type | 	Usage                                                                                                                                                                                                                                                                                                             |
+| Property               | Value type | 	Usage                                                                                                                                                                                                                                                                                                             |
 |------------------------|:----------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | JButton.square         |   boolean  | If possible makes the button square sized. If not declared otherwise (by a theme) it makes the arc size smaller.                                                                                                                                                                                                                                       |
 | JButton.thin           |   boolean  | Smaller spacing between border and label.                                                                                                                                                                                                                                                                                                              |
@@ -83,7 +83,7 @@ You can try out all combinations of modifiers in the demo classes.
 | JButton.variant        |   String   | <ul> <li>onlyLabel: Only the label of the button is painted.</li> <li>shadow: Instead of the border a shadow is painted on mouse over   (rollover needs to be enabled).</li> <li>fullShadow: Same as 'shadow' but it uses the full rectangle of the button without curved corners.</li><li>Any other value will behave as if ````null```` is given.</li> </ul> |
 
 ## ToggleButton
-| Propety                         | Value type | 	Usage                                                                                                              |
+| Property                         | Value type | 	Usage                                                                                                              |
 |---------------------------------|:----------:|--------------------------------------------------------------------------------------------------------------------|
 | JToggleButton.variant           |   String   | <ul> <li>slider: A slider appearance.</li> <li>Any other value will behave as if ````null```` is given.</li> </ul> |
 | JToggleButton.isTreeCellEditor  |   boolean  | Signals that the ToggleButton is used as a tree cell editor. Currently has no effect.                              |
@@ -92,26 +92,26 @@ You can try out all combinations of modifiers in the demo classes.
 ![Slider variant of JToggleButton](https://raw.githubusercontent.com/weisJ/darklaf/master/img/sliderToggleButton.gif)
 
 ## CheckBox & RadioButton
-| Propety                         | Value type | 	Usage                                                                                              |
+| Property                         | Value type | 	Usage                                                                                              |
 |---------------------------------|:----------:|----------------------------------------------------------------------------------------------------|
 | JToggleButton.isTreeCellEditor  |   boolean  | Signals that the ToggleButton is used as a tree cell editor. Adjusts insets to align accordingly.  |
 | JToggleButton.isTableCellEditor |   boolean  | Signals that the ToggleButton is used as a table cell editor. Adjusts insets to align accordingly. |
 
 ## ComboBox
-| Propety                     | Value type | 	Usage                                                                                                            |
+| Property                     | Value type | 	Usage                                                                                                            |
 |-----------------------------|:----------:|------------------------------------------------------------------------------------------------------------------|
 | JComboBox.isTreeCellEditor  |   boolean  | Signals that the ComboBox is used as a tree cell editor. Changes border and adjusts insets to align accordingly. |
 | JComboBox.isTableCellEditor |   boolean  | Signals that the ComboBox is used as a table cell editor. Changes border and insets to align accordingly.        |
 
 ## Spinner
-| Propety                    | Value type | 	Usage                                                                                                                                                          |
+| Property                    | Value type | 	Usage                                                                                                                                                          |
 |----------------------------|:----------:|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | JSpinner.variant           | String     | <ul> <li>plusMinus: Replaces the up down arrows with plus and minus respectively</li> <li>Any other value will behave as if ````null```` is given.</li>  </ul> |
 | JSpinner.isTreeCellEditor  |   boolean  | Signals that the JSpinner is used as a tree cell editor. Changes border and adjusts insets to align accordingly.                                               |
 | JSpinner.isTableCellEditor |   boolean  | Signals that the JSpinner is used as a table cell editor. Changes border and insets to align accordingly.                                                      |
 
 ## Slider
-| Propety                     | Value type | 	Usage                                                                                                                                                                                                         |
+| Property                     | Value type | 	Usage                                                                                                                                                                                                         |
 |-----------------------------|:----------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Slider.variant              | String     | <ul> <li>volume: Gives an alternative volume visual for the slider.</li> <li>Any other value will behave as if ````null```` is given.</li> </ul>                                                              |
 | Slider.instantScrollEnabled |   boolean  | Instead of incrementing towards the mouse position, when clicked on the track the slider immediately takes on the value at the mouse location.                                                                |
@@ -120,12 +120,12 @@ You can try out all combinations of modifiers in the demo classes.
 ![Volume slider variant](https://raw.githubusercontent.com/weisJ/darklaf/master/img/volumeSlider.gif)
 
 ## TextComponent
-| Propety                         | Value type | 	Usage                                                                                    |
+| Property                         | Value type | 	Usage                                                                                    |
 |---------------------------------|:----------:|------------------------------------------------------------------------------------------|
 | JTextComponent.roundedSelection | boolean    | If enabled the selection highlight will have rounded corners. This is enabled by default |
 
 ## TextField
-| Propety                        | Value type | 	Usage                                                                                                                                                     |
+| Property                        | Value type | 	Usage                                                                                                                                                     |
 |--------------------------------|:----------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | JTextField.variant             | String     | <ul> <li>search: Search box visual style. Includes a button to delete the query.</li> <li>Any other value will behave as if  null is given.</li> </ul>    |
 | JTextField.Search.FindPopup    | JPopupMenu | If ````JTextField.variant == search```` the popup is activated by pressing the now visible visual cue.                                                    |
@@ -138,14 +138,14 @@ You can try out all combinations of modifiers in the demo classes.
 
 
 ## PasswordField
-| Propety            | Value type | 	Usage                                                                                    |
+| Property            | Value type | 	Usage                                                                                    |
 |--------------------|:----------:|------------------------------------------------------------------------------------------|
 | PasswordField.view | boolean    | If enabled an eye icon is painted which, when pressed, shows the password in plain text. |
 
 ![PasswordField](https://raw.githubusercontent.com/weisJ/darklaf/master/img/passwordField.gif)
 
 ## ProgressBar
-| Propety             | Value type | 	Usage                                                                                                            |
+| Property             | Value type | 	Usage                                                                                                            |
 |---------------------|:----------:|------------------------------------------------------------------------------------------------------------------|
 | JProgressBar.failed |   boolean  | If enabled the progress bar takes on a red color. (this has higher precedence than ````JProgressBar.passed````.) |
 | JProgressBar.passed |   boolean  | If enabled the progress bar takes on a green color.                                                              |
@@ -153,12 +153,12 @@ You can try out all combinations of modifiers in the demo classes.
 ![](https://raw.githubusercontent.com/weisJ/darklaf/master/img/progressBar.gif)
 
 ## SplitPane
-| Propety          | Value type | 	Usage                                                                                                                                            |
+| Property          | Value type | 	Usage                                                                                                                                            |
 |------------------|:----------:|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | JSplitPane.style | String     | <ul> <li>volume: Gives an alternative volume visual for the slider.</li> <li>Any other value will behave as if ````null```` is given.</li> </ul> |
 
 ## TabbedPane
-| Propety                         | Value type | 	Usage                                                                                                                          |
+| Property                         | Value type | 	Usage                                                                                                                          |
 |---------------------------------|:----------:|--------------------------------------------------------------------------------------------------------------------------------|
 | JTabbedPane.dndEnabled          | boolean    | Enabled DnD support for TabbedPanes. Tabs can be moved between any TabPanes.                                                   |
 | JTabbedPane.showNewTabButton    | boolean    | If enabled shows a floating button next to the tabs. Any action can be assigned but the intended use is for creating new tabs. |
@@ -174,14 +174,14 @@ You can try out all combinations of modifiers in the demo classes.
 | JTabbedPane.contentBorderInsets | Insets     | Insets for the content area.                                                                                                   |
 
 ## Table
-| Propety                        | Value type | 	Usage                                                                                                                                                                                                                                             |
+| Property                        | Value type | 	Usage                                                                                                                                                                                                                                             |
 |--------------------------------|:----------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | JTable.alternateRowColor       | boolean    | If enabled the table will alternate between two colors for the rows.                                                                                                                                                                              |
 | JTable.renderBooleanAsCheckBox | boolean    | If enabled the table will try to render boolean values using a CheckBox or RadioButton.                                                                                                                                                           |
 | JTable.booleanRenderType       | String     | <ul> <li>radioButton: A RadioButton is used for boolean rendering/editing.</li> <li>checkBox: A CheckBox is used for boolean rendering/editing.</li> <li>Any other value or ````null```` will behave as if ````checkBox````(this can be overwritten by a theme) is given.</li>  </ul> |
 
 ## List
-| Propety                 | Value type | 	Usage                                                                |
+| Property                 | Value type | 	Usage                                                                |
 |-------------------------|:----------:|----------------------------------------------------------------------|
 | JList.alternateRowColor | boolean    | If enabled the list will alternate between two colors for the items. |
 
