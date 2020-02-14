@@ -73,6 +73,8 @@ without looking out of place. Also ````JTable and JTree```` support boolean rend
 # Alternative visuals/behaviour for components
 Some components enjoy alternative visual styles or behaviour.
 You can try out all combinations of modifiers in the demo classes.
+These properties are intended for the use of extending the LaF or creating UI-classes for custom components.
+If you just want to change the general visuals the preferred way is to do it by creating a custom [theme](https://github.com/weisJ/darklaf/wiki/Theming).
 
 ## Button
 | Property               | Value type | 	Usage                                                                                                                                                                                                                                                                                                             |
