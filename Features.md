@@ -133,7 +133,7 @@ If you just want to change the general visuals the preferred way is to do it by 
 | JTextField.Search.FindPopup    | JPopupMenu | If ````JTextField.variant == search```` the popup is activated by pressing the now visible visual cue.                                                    |
 | JTextField.Search.noBorderRing | boolean    | If enabled and the ````JTextField.variant == search```` no border is painted.                                                                             |
 | JTextField.isCellEditor        | boolean    | Signals that the TextField is used as a table cell editor. Changes border and insets to align accordingly.                                                |
-| JTextField.hasError            | boolean    | If true the border and focus ring is painted red.                                                                                                         |
+| JTextComponent.hasError            | boolean    | If true the border and focus ring is painted red. This applies to any JTextComponent that has the TextField border.                                                                                                        |
 | JTextField.alternativeArc      | boolean    | Chooses the alternative arc size. This may result in a bigger or smaller arc size based on the other properties and how the theme specifies these values. |
 
 ![TextField with search and with searchpopup enabled](https://raw.githubusercontent.com/weisJ/darklaf/master/img/searchField.png)
@@ -142,7 +142,7 @@ If you just want to change the general visuals the preferred way is to do it by 
 ## PasswordField
 | Property            | Value type | 	Usage                                                                                    |
 |--------------------|:----------:|------------------------------------------------------------------------------------------|
-| PasswordField.view | boolean    | If enabled an eye icon is painted which, when pressed, shows the password in plain text. |
+| JPasswordField.showViewIcon| boolean    | If enabled an eye icon is painted which, when pressed, shows the password in plain text. |
 
 ![PasswordField](https://raw.githubusercontent.com/weisJ/darklaf/master/img/passwordField.gif)
 
