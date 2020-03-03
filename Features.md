@@ -8,6 +8,8 @@ In contrast to simply setting
 
 ![Aero snap on windows](https://raw.githubusercontent.com/weisJ/darklaf/master/img/expand.gif)
 
+You can disable the custom decorations by setting `LafManager.setDecorationsEnabled(false)` or passing `-Ddarklaf.decorations=false` to the JVM (equivalently setting `System.setProperty("darklaf.decorations", "false")`).
+
 # Theming
 |![Darcula Theme](https://github.com/weisJ/darklaf/blob/master/img/file_chooser_darcula.png) | ![IntelliJ Theme](https://github.com/weisJ/darklaf/blob/master/img/file_chooser_intellij.png)|
 |:------------:|:-------------:|
