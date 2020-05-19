@@ -5,6 +5,8 @@ Many component can be customized using client properties.
 comp.putClientProperty(key, value);
 ````
 
+All properties can be found on [weisj.github.io/darklaf-docs](https://weisj.github.io/darklaf-docs/).
+
 ## JButton
 These properties also apply to `JToggleButton`.
 
