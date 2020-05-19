@@ -5,7 +5,7 @@ class provides functionality to control tooltip position.
 This way tooltips with an anchored balloon like appearance are possible.
 
 Darklaf provides a default context for any component that specifies its `ToolTipConstants.KEY_STYLE` value
-as `ToolTipConstants.STYLE_BALOON` (see [Properties/JToolTip]()).
+as `ToolTipConstants.STYLE_BALOON` (see [Properties/JToolTip](https://github.com/weisJ/darklaf/wiki/Properties#jtooltip)).
 
 The default context will align the tooltip centered to the bottom edge of the component respecting the border insets. If the tooltip doesn't fit inside the current frame the position is based on whether it can be fit inside the current screen.
 

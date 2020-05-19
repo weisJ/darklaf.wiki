@@ -12,6 +12,6 @@ System.setProperty(key, value)
 | darklaf.tableBooleanRenderer | true, false | Sets whether boolean values in tables should be rendered using a checkbox. | true | Table.renderBooleanAsCheckBox |
 | darklaf.treeBooleanRenderer | true, false | Sets whether boolean values in trees should be rendered using a checkbox. | true | Tree.renderBooleanAsCheckBox |
 | darklaf.roundedSelection | true, false | Sets whether selections should be painted with rounded corners | true | TextComponent.roundedSelection |
-| darklaf.borderlessIconButtons | true, false | If true buttons that are not focusable and contain no text are converted to the borderless variant. See [Properties/JButton](). | true | Button.convertIconOnlyToBorderless |
-| darklaf.treeLineStyle | line, dashed, none | Sets the default style for tree lines. See [Properties/JTree](). | line | Tree.defaultLineStyle |
-| darklaf.spDividerStyle | grip, gripBorderless, line, invisible | Sets the default style for splitpane dividers. See [Properties/JSplitPane](). | grip | SplitPane.defaultDividerStyle |
+| darklaf.borderlessIconButtons | true, false | If true buttons that are not focusable and contain no text are converted to the borderless variant. See [Properties/JButton]()https://github.com/weisJ/darklaf/wiki/Properties#jbutton. | true | Button.convertIconOnlyToBorderless |
+| darklaf.treeLineStyle | line, dashed, none | Sets the default style for tree lines. See [Properties/JTree](https://github.com/weisJ/darklaf/wiki/Properties#jtree). | line | Tree.defaultLineStyle |
+| darklaf.spDividerStyle | grip, gripBorderless, line, invisible | Sets the default style for splitpane dividers. See [Properties/JSplitPane](https://github.com/weisJ/darklaf/wiki/Properties#jsplitpane). | grip | SplitPane.defaultDividerStyle |

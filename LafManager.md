@@ -39,7 +39,7 @@ A theme can be set in multiple ways.
   ````java
   LafManager.installTheme(LafManager.getPreferredThemeStyle());
   ````
-  If native code is [allowed](Globlas) this will report the system preferences if available. Otherwise it will fall back to a `ContrastRule.STANDARD, ColorToneRule.LIGHT` theme.
+  If native code is [allowed](https://github.com/weisJ/darklaf/wiki/Globals) this will report the system preferences if available. Otherwise it will fall back to a `ContrastRule.STANDARD, ColorToneRule.LIGHT` theme.
 
 See [`ThemeProvider`](https://github.com/weisJ/darklaf/blob/master/theme/src/main/java/com/github/weisj/darklaf/theme/info/ThemeProvider.java), [`DefaultThemeProvider`](https://github.com/weisJ/darklaf/blob/master/theme/src/main/java/com/github/weisj/darklaf/theme/info/DefaultThemeProvider.java)
 
@@ -80,7 +80,7 @@ or integrate the settings panel in your application
 comp.add(ThemeSettings.getSettingsPanel());
 ````
 
-![Missing]()
+![Theme Monitoring](https://user-images.githubusercontent.com/31143295/79672781-3f67b600-81d5-11ea-9909-961044728c18.gif)
 
 If you want to save the settings between sessions you will still need to handle it yourself. THe values can be simply checked by obtaining the `ThemeSettings` instance.
 

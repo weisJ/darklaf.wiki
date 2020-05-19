@@ -178,8 +178,16 @@ From left to right: `DarkSplitPaneUI.STYLE_GRIP`, `DarkSplitPaneUI.STYLE_GRIP_BO
 Demo: [TabbedPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/tabbedPane/TabbedPaneDemo.java)
 
 ## JToolTip
+| Property | ValueType | Possible Value | Default Value | Effect |
+|:--------:|:---------:|:--------------:|:-------------:|:------:|
+| `DarkTooltipUI.KEY_STYLE` | `String` |  `DarkTooltipUI.VARIANT_PLAIN`, `DarkTooltipUI.VARIANT_BALLOON`, `DarkTooltipUI.VARIANT_PLAIN_BALLOON` | `DarkTooltipUI.VARIANT_PLAIN_BALLOON` | See below. |
+| `DarkTooltipUI.KEY_CONTEXT` | `ToolTipContext` | any | `null` | Overwrites the default tooltip context when the style is `DarkTooltipUI.VARIANT_BALLOON`. See [tooltip api](https://github.com/weisJ/darklaf/wiki/Tooltips#tooltip-api). |
 
-Further information about the tooltip API can be found here []().
+Visuals for the `DarkTooltipUI.KEY_STYLE` property:
+
+![Missing]()
+
+Further information about the tooltip API can be found [here](https://github.com/weisJ/darklaf/wiki/Tooltips#tooltip-api).
 
 Demo: [ToolTipDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/toolTip/ToolTipDemo.java)
 
