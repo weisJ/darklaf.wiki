@@ -3,8 +3,8 @@
 Darklaf provides a factory class for creating borders
 in the style of the rest of the UI.
 
-There are two types of borders available. Both are a line border and differ only in their colour:
-- Line border: This is the default border colour for components.
+There are two types of borders available. Both are a line border and differ only in their color:
+- Line border: This is the default border color for components.
 - Widget line border: Color used for some more high level components and separators.
 
 Note that there is really no essential difference between the two border types with respect to purpose.
