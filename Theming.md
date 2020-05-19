@@ -1,4 +1,7 @@
 # Theming
+
+**Note: This page is currently not up to date.**
+
 This look and feel supports custom themes where you can customize
 (almost) everything.
 A theme consists of two parts. The theme property files and the theme class declaration. A simple example for the latter may look like this.
