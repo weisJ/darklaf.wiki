@@ -1,3 +1,5 @@
+**Note: This page is currently not up to date.**
+
 You can load both normal image icons and svg icons using the properties The parses will detect the ````.svg```` file ending and load it appropriately. Icons in svg form are preferred and support additional features you can use.
 
 Generally all icons are lazily loaded which means all information needed for them to be displayed is only loaded into memory once a request is made to the icon to either be painted or calculate it's size.
