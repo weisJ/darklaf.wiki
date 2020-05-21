@@ -34,6 +34,8 @@ JButton button = new JButton(icon);
 button.setFocusable(false);
 ````
 
+![Borderless Button](https://github.com/weisJ/darklaf/wiki/borderless_button.gif)
+
 #### Grouping buttons
 By utilising the `DarkButtonUI.KEY_CORNER` and `DarkButtonUI.KEY_X_NEIGHBOUR` properties one can created grouped buttons constructions.
 
@@ -45,11 +47,11 @@ Some examples:
 
 Buttons laid out in a row ([GroupedButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/GroupedButtonDemo.java)):
 
-![Missing]()
+![Row buttons](https://github.com/weisJ/darklaf/wiki/grouped_buttons.png)
 
 Buttons laid out in a 3x3 grid ([GridButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/GridButtonsDemo.java)):
 
-![Missing]()
+![Grid Buttons](https://github.com/weisJ/darklaf/wiki/grid_buttons.png)
 
 Demo:  [ButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/ButtonDemo.java), [GroupedButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/GroupedButtonDemo.java), [GridButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/GridButtonsDemo.java)
 
@@ -73,9 +75,8 @@ Demo: [ToggleButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/t
 
 Visuals for the `DarkSpinnerUI.KEY_VARIANT` property:
 
-![Missing]()
-
-`DarkSpinnerUI.KEY_VARIANT = DarkSpinnerUI.VARIANT_PLUS_MINUS`
+![Default Spinner](https://github.com/weisJ/darklaf/wiki/spinner_normal.png)
+![Plus/Minus Spinner](https://github.com/weisJ/darklaf/wiki/spinner_math_.png)
 
 Demo: [SpinnerDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/spinner/SpinnerDemo.java)
 
