@@ -107,13 +107,19 @@ Any component that inherits from `JTextComponent` can use these properties.
 
 Visuals for the `DarkTextUI.KEY_ROUNDED_SELECTION` and `DarkTextUI.KEY_EXTEND_LINE_SELECTION` properties:
 
-![Missing]()
+![Selection rounded extended](https://github.com/weisJ/darklaf/wiki/selection_rounded_extended.png)
 
-`DarkTextUI.KEY_ROUNDED_SELECTION, DarkTextUI.KEY_EXTEND_LINE_SELECTION=true` from top to bottom: `true, true`, `true, false`, `false, true`, `false, false`. 
+![Selection rounded](https://github.com/weisJ/darklaf/wiki/selection_rounded.png)
+
+![Selection extended](https://github.com/weisJ/darklaf/wiki/selection_extended.png)
+
+![Selection](https://github.com/weisJ/darklaf/wiki/selection.png)
+
+`DarkTextUI.KEY_ROUNDED_SELECTION, DarkTextUI.KEY_EXTEND_LINE_SELECTION` from top to bottom: `true, true`, `true, false`, `false, true`, `false, false`. 
 
 Visuals for the `DarkTextUI.KEY_HAS_ERROR` property:
 
-![Missing]()
+![Text error](https://github.com/weisJ/darklaf/wiki/text_error.png)
 
 From top to bottom: `false`, `true`
 
@@ -172,7 +178,7 @@ Demo: [ProgressBarDemo](https://github.com/weisJ/darklaf/blob/master/core/src/te
 
 Visuals for the `DarkSplitPaneUI.KEY_STYLE` property:
 
-![Missing]()
+![Grip](https://github.com/weisJ/darklaf/wiki/divider_grip.png)![Grip borderless](https://github.com/weisJ/darklaf/wiki/divider_gripBorderless.png)![Line](https://github.com/weisJ/darklaf/wiki/divider_line.png)![Invisible](https://github.com/weisJ/darklaf/wiki/divider_invisible.png)
 
 From left to right: `DarkSplitPaneUI.STYLE_GRIP`, `DarkSplitPaneUI.STYLE_GRIP_BORDERLESS` `DarkSplitPaneUI.STYLE_LINE` `DarkSplitPaneUI.STYLE_INVISIBLE`
 
