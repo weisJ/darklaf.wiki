@@ -76,7 +76,7 @@ Demo: [ToggleButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/t
 Visuals for the `DarkSpinnerUI.KEY_VARIANT` property:
 
 ![Default Spinner](https://github.com/weisJ/darklaf/wiki/spinner_normal.png)
-![Plus/Minus Spinner](https://github.com/weisJ/darklaf/wiki/spinner_math_.png)
+![Plus/Minus Spinner](https://github.com/weisJ/darklaf/wiki/spinner_math.png)
 
 Demo: [SpinnerDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/spinner/SpinnerDemo.java)
 
