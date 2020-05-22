@@ -16,10 +16,11 @@ These properties also apply to `JToggleButton`.
 | `DarkButtonUI.KEY_HOVER_COLOR` | `Color` | any | `null` | If the style is a borderless variant this is used as the background color when hovered. |
 | `DarkButtonUI.KEY_CLICK_COLOR` | `Color` | any | `null` | If the style is a borderless variant this is used as the background color when clicked. |
 | `DarkButtonUI.KEY_SQUARE` |  `boolean` | `true`, `false` | `false` | If true the button aims to be square and the corner radius gets smaller |
+| `DarkButtonUI.KEY_ROUND` | `boolean` | `true`, `false` | `false` | If true the the button will have corner arc that span the complete height. |
 | `DarkButtonUI.KEY_ALT_ARC` | `boolean` | `true`, `false` | `false` | If true the respectively other arc is used based on the value of `DarkButtonUI.KEY_SQUARE`|
 | `DarkButtonUI.KEY_NO_ARC` | `boolean` | `true`, `false` | `false` | If true the border will be painted without an arc |
 | `DarkButtonUI.KEY_THIN` | `boolean` | `true`, `false` | `false` | If true the the button will have smaller insets. |
-| `DarkButtonUI.KEY_THIN` | `boolean` | `true`, `false` | `false` | If true [automatic borderless conversion]() is disabled. |
+| `DarkButtonUI.KEY_NO_BORDERLESS_OVERWRITE` | `boolean` | `true`, `false` | `false` | If true [automatic borderless conversion]() is disabled. |
 | `DarkButtonUI.KEY_CORNER` | `AlignmentEx` | any | `null` | Removes part of the border. Should be used in combination with the `DarkButtonUI.KEY_X_NEIGHBOUR` properties. See [grouping buttons](). |
 | `DarkButtonUI.KEY_X_NEIGHTBOUR`, `X in [TOP_LEFT, TOP, TOP_RIGHT, LEFT, RIGHT, BOTTOM_LEFT, BOTTOM, BOTTOM_RIGHT]` | `JComponent` | any | `null` | See [grouping buttons](). |
 
@@ -103,6 +104,7 @@ Any component that inherits from `JTextComponent` can use these properties.
 | `DarkTextUI.KEY_ROUNDED_SELECTION` | `boolean` | `true`, `false` | `true` | If true text selection is painted with rounded corners. |
 | `DarkTextUI.KEY_EXTEND_LINE_SELECTION` | `boolean` | `true`, `false` | `false` (For subclasses of `JEditorPane`: `true`) | If true the selection highlight is extended to the end of the line |
 | `DarkTextUI.KEY_HAS_ERROR` | `boolean` | `true`, `false` | `false` | If true the focus border is painted in red |
+| `DarkTextUI.KEY_HAS_WARNING` | `boolean` | `true`, `false` | `false` | If true the focus border is painted in orange |
 | `DarkTextUI.KEY_DEFAULT_TEXT` | `String` | any | `null` | If set and the component contains no text the default text is painted instead. |
 
 Visuals for the `DarkTextUI.KEY_ROUNDED_SELECTION` and `DarkTextUI.KEY_EXTEND_LINE_SELECTION` properties:
@@ -117,11 +119,11 @@ Visuals for the `DarkTextUI.KEY_ROUNDED_SELECTION` and `DarkTextUI.KEY_EXTEND_LI
 
 `DarkTextUI.KEY_ROUNDED_SELECTION, DarkTextUI.KEY_EXTEND_LINE_SELECTION` from top to bottom: `true, true`, `true, false`, `false, true`, `false, false`. 
 
-Visuals for the `DarkTextUI.KEY_HAS_ERROR` property:
+Visuals for the `DarkTextUI.KEY_HAS_ERROR` and `DarkTextUI.KEY_HAS_WARNING` properties:
 
 ![Text error](https://github.com/weisJ/darklaf/wiki/text_error.png)
 
-From top to bottom: `false`, `true`
+![Text Warning](https://github.com/weisJ/darklaf/wiki/text_warning.png)
 
 Visuals for the `DarkTextUI.KEY_DEFAULT_TEXT` property:
 
