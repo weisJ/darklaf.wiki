@@ -103,7 +103,7 @@ The given text component will be automatically wrapped inside a `JScrollPane`.
 ![NumberedTextComponent](https://raw.githubusercontent.com/weisJ/darklaf/master/img/numberingPane.gif)
 
 ### Usage
-`````java
+````java
 JTextArea textArea = new JTextArea();
 textArea.setText(...);
 NumberedTextComponent numberedPane = new NumberedTextComponent(textArea);
