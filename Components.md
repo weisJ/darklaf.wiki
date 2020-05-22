@@ -156,7 +156,7 @@ slider.putClientProperty(DarkSliderUI.KEY_VARIANT, DarkSliderUI.VARIANT_VOLUME);
 slider.putClientProperty(DarkSliderUI.KEY_INSTANT_SCROLL, true);
 ````
 
-See [Properties/JSlider]() for all properties.
+See [Properties/JSlider](https://github.com/weisJ/darklaf/wiki/Properties#jslider) for all properties.
 
 ![Volume Slider](https://raw.githubusercontent.com/weisJ/darklaf/master/img/volumeSlider.gif)
 
@@ -250,6 +250,7 @@ Demo: [ButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/ja
 Component that displays a loading animation.
 
 ![Loading Indicator](https://user-images.githubusercontent.com/31143295/80867171-f6af0300-8c92-11ea-8fad-0a997d789cfd.gif)
+
 ### Usage
 ````java
 LoadingIndicator indicator = new LoadingIndicator("Load Indicator");
@@ -262,6 +263,21 @@ indicator.setEnabled(false); // Hide the loading animation.
 See [LoadingIndicator](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/loading/LoadingIndicator.html)
 
 Demo: [LoadIndicatorDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/label/LoadIndicatorDemo.java)
+
+# HelpButton & HelpMenuItem
+Button and MenuItem that display a help icon.
+
+![Help Button](https://github.com/weisJ/darklaf/wiki/help_button.png)
+
+### Usage
+
+````java
+HelpButton helpButton = new HelpButton();
+
+HelpMenuItem helpMenuItem = new HelpMenuItem("Help");
+````
+
+Demo: [HelpButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/HelpButtonDemo.java)
 
 # ScrollPopupMenu
 A popup menu that wraps its content in a scroll pane if the content size becomes too big.
