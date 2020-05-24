@@ -14,35 +14,25 @@ You can use a custom context by providing it through `ToolTipConstants.KEY_CONTE
 By default, buttons specify the `ToolTipConstants.STYLE_BALOON` style.
 
 ### Examples
-####`setAlignInside(boolean)`
-`setAlignInside(true)`:
-Todo
-`setAlignInside(false)`:
-Todo
+In the following pictures the alignment values appear as they would on a compass with `Alignment.CENTER` in the middle.
+In all examples `setIgnoreBorder(false)` is used unless stated otherwise.
 
-####`setToolTipInsets(Insets)`
-Todo
+All values of `setAlignment(alignment)` except `Alignment.CENTER`:
 
-####`setIgnoreBorder(boolean)`
-Todo
+- `setAlignInside(false)` 
+  ![Alignments](https://github.com/weisJ/darklaf/wiki/tooltip.png)
 
-####`setUseBestFot(boolean)`
-Todo
+- `setAlignInside(true)`
+  ![Alignments Inside](https://github.com/weisJ/darklaf/wiki/tooltip_inside.png)
 
-####`setToolTipRectSupplier(Function<MouseEvent, Rectangle>)`:
-Todo
+If `setAlignment(Alignment.CENTER)` is used one also needs to specify `setCenterAlignment(alignment)`.
+Here `setAlignInside(boolean)` and `setIgnoreBorder(boolean)` have no effect on the result.
 
-####`setApplyComponentInsetsToRect(boolean)`:
-Todo
+![Alignment Center](https://github.com/weisJ/darklaf/wiki/tooltip_center.png)
 
-####`setInsideArea(Area)` & `setInsideArea(Rectangle)`
-Todo
+When using `setIgnoreBorder(true)` the border insets will be subtracted when calculating the position.
+For example this is the result when using ``setAlignment(Alignment.NORTH)` in combination with `setIgnoreBorder(true)`:
 
-####`setHideOnExit(boolean)`:
-`setHideOnExit(false)`:
-Todo
-
-`setHideOnExit(true)`:
-Todo
+![Ignore Border North](https://github.com/weisJ/darklaf/wiki/tooltip_ignoreborder_north.png)
 
 See: [`ToolTipContext`](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tooltip/ToolTipContext.html), [ToolTipDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/toolTip/ToolTipDemo.java)
