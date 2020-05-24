@@ -196,7 +196,13 @@ Demo: [TabbedPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/tes
 
 Visuals for the `DarkTooltipUI.KEY_STYLE` property:
 
-![Missing]()
+![Balloon](https://github.com/weisJ/darklaf/wiki/tooltip_balloon.png)
+
+![Balloon Plain](https://github.com/weisJ/darklaf/wiki/tooltip_plain_balloon.png)
+
+![Plain](https://github.com/weisJ/darklaf/wiki/tooltip_plain.png)
+
+From top to bottom: `DarkTooltipUI.VARIANT_BALLOON`, `DarkTooltipUI.VARIANT_PLAIN_BALLOON`, `DarkTooltipUI.VARIANT_PLAIN`.
 
 Further information about the tooltip API can be found [here](https://github.com/weisJ/darklaf/wiki/Tooltips#tooltip-api).
 

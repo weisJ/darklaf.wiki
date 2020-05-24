@@ -209,7 +209,7 @@ Demo: [TextFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test
 # QuickColorChooser
 A component that displays the currently selected color and opens a popup color chooser when pressed.
 
-![Missing]()
+![QuickColorChooser](https://github.com/weisJ/darklaf/wiki/popup_color_chooser.png)
 
 ### Usage
 
@@ -282,7 +282,7 @@ Demo: [HelpButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/tes
 # ScrollPopupMenu
 A popup menu that wraps its content in a scroll pane if the content size becomes too big.
 
-![Missing]()
+![ScrollPopupMenu](https://github.com/weisJ/darklaf/wiki/scroll_popup_menu.png)
 
 ### Usage
 ````java
