@@ -33,6 +33,6 @@ Here `setAlignInside(boolean)` and `setIgnoreBorder(boolean)` have no effect on 
 When using `setIgnoreBorder(true)` the border insets will be subtracted when calculating the position.
 For example this is the result when using ``setAlignment(Alignment.NORTH)` in combination with `setIgnoreBorder(true)`:
 
-![Ignore Border North](https://github.com/weisJ/darklaf/wiki/tooltip_ignoreborder_north.png)
+![Ignore Border North](https://github.com/weisJ/darklaf/wiki/tooltip_ignore_border_north.png)
 
 See: [`ToolTipContext`](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tooltip/ToolTipContext.html), [ToolTipDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/toolTip/ToolTipDemo.java)
