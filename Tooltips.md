@@ -9,7 +9,7 @@ as `ToolTipConstants.STYLE_BALOON` (see [Properties/JToolTip](https://github.com
 
 The default context will align the tooltip centered to the bottom edge of the component respecting the border insets. If the tooltip doesn't fit inside the current frame the position is based on whether it can be fit inside the current screen.
 
-You can use a custom context by providing it through `ToolTipConstants.KEY_CONTEXT` property in combination with `ToolTipConstants.KEY_STYLE = ToolTipConstants.STYLE_BALOON`.
+You can use a custom context by providing it through `ToolTipConstants.KEY_CONTEXT` property.
 
 By default, buttons specify the `ToolTipConstants.STYLE_BALOON` style.
 
