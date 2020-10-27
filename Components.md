@@ -290,3 +290,14 @@ ScrollPopupMenu popupMenu = new ScrollPopupMenu(200); // The popup will have a m
 ````
 
 See [ScrollPopupMenu](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/ScrollPopupMenu.html)
+
+# JSplitButton
+A button which has a custom popup menu.
+If there is no `ActionListener` or `Action` installed on the button the it will simply open the popup menu. Otherwise it gains a separate drop-down button which toggles the popup.
+
+### Usage
+````java
+JSplitButton button = new JSplitButton("Button Test");
+JPopupMenu menu = button.getActionMenu();
+// Popuplate menu.
+````

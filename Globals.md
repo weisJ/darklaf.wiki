@@ -15,3 +15,7 @@ System.setProperty(key, value)
 | darklaf.borderlessIconButtons | true, false | If true buttons that are not focusable and contain no text are converted to the borderless variant. See [Properties/JButton]()https://github.com/weisJ/darklaf/wiki/Properties#jbutton. | true | Button.convertIconOnlyToBorderless |
 | darklaf.treeLineStyle | line, dashed, none | Sets the default style for tree lines. See [Properties/JTree](https://github.com/weisJ/darklaf/wiki/Properties#jtree). | line | Tree.defaultLineStyle |
 | darklaf.spDividerStyle | grip, gripBorderless, line, invisible | Sets the default style for splitpane dividers. See [Properties/JSplitPane](https://github.com/weisJ/darklaf/wiki/Properties#jsplitpane). | grip | SplitPane.defaultDividerStyle |
+| darklaf.treeRowPopup | true, false | If enabled the full width of a tree row will be displayed in a popup if obscured | true | Tree.showFullRowInPopup |
+| darklaf.tooltipStyle | plain, balloon, plain_balloon | The default style of tooltips. See [Properties/JToolTip](https://github.com/weisJ/darklaf/wiki/Properties#jtooltip) | plain | ToolTip.defaultStyle |
+| darklaf.unifiedMenuBar | true, false | If enabled the menubar will be joined with the titlebar (Windows only) | true | TitlePane.unifiedMenuBar |
+| darklaf.animations | true, false | enabled or disables all animations | true | ToggleButton.animated, ScrollBar.animated, Tree.iconAnimations |

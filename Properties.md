@@ -239,3 +239,9 @@ Visuals for the `DarkTreeUI.KEY_LINE_STYLE` property:
 From left to right `DarkTreeUI.STYLE_NONE`, `DarkTreeUI.STYLE_LINE`, `DarkTreeUI.STYLE_DASHED`.
 
 Demo: [TreeDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/tree/TreeDemo.java)
+
+## JRootPane
+| Property | ValueType | Possible Value | Default Value | Effect |
+|:--------:|:---------:|:--------------:|:-------------:|:------:|
+| `DarkRootPaneUI.HIDE_TITLEBAR` | `boolean` |  `true`, `false` | `false` | If true the titlebar will be hidden. (Requires custom decorations to be enabled.) |
+| `DarkRootPaneUI.KEY_UNIFIED_MENUBAR` | `boolean` |  `true`, `false` | `ture` | If true the titlebar will be joined with the titlebar. (Windows only.) |
