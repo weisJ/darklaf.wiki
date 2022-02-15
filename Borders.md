@@ -16,5 +16,5 @@ See [DarkBorders](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/
 ### Usage 
 ````java
 comp1.setBorder(DarkBorders.createLineBorder(1,1,1,1));
-comp2.setBorder(DarkBorders.createWidgetLineBorder(1,1,1));
+comp2.setBorder(DarkBorders.createWidgetLineBorder(1,1,1,1));
 ````
