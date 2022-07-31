@@ -36,7 +36,7 @@ TristateCheckBoxMenuItem menuItem = new TristateCheckBoxMenuItem("I am a menu it
 
 See [TristateCheckBox](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tristate/TristateCheckBox.html), [TristateCheckBoxMenuItem](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tristate/TristateCheckBoxMenuItem.html), [TristateButtonModel](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tristate/TristateButtonModel.html)
 
-Demo: [TriCheckBoxDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/checkBox/TriCheckBoxDemo.java)
+Demo: [TriCheckBoxDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/checkBox/TriCheckBoxDemo.java)
 
 # OverlayScrollPane
 ScrollPane that displays the scrollbars overlaid above the content.
@@ -63,7 +63,7 @@ oscroll.setViewportView(otherComponent);
 
 See [OverlayScrollPane](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/index.html?com/github/weisj/darklaf/components/OverlayScrollPane.html)
 
-Demo: [OverlayScrollPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/scrollPane/OverlayScrollPaneDemo.java)
+Demo: [OverlayScrollPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/scrollPane/OverlayScrollPaneDemo.java)
 # JTabFrame
 Component that acts as a tabbed pane just for a complete frame around a content area. There are eight slots where a component can be open at a time and an additional slot in the middle that which always holds the same view.
 JTabFrame aims to replicate the component used in IntelliJ.
@@ -94,7 +94,7 @@ tabFrame.setTabEnabled(Alignment.NORTH, 0, false); // Disables the tab.
 ````
 See [JTabFrame](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tabframe/JTabFrame.html), [PanelPopup](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tabframe/PanelPopup.html), [TabbedPopup](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tabframe/TabbedPopup.html)
 
-Demo: [TabFrameDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/tabFrame/TabFrameDemo.java)
+Demo: [TabFrameDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/tabFrame/TabFrameDemo.java)
 
 # NumberedTextComponent
 A component that adds line numbering to a `JTextComponent`. Icons can be added to the gutter next to the line numbers and events for clicking the can be received.
@@ -146,7 +146,7 @@ class CustomIconListener implements IconListener {
 
 See [NumberedTextComponent](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/text/NumberedTextComponent.html)
 
-Demo: [TabFrameDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/tabFrame/TabFrameDemo.java)
+Demo: [TabFrameDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/tabFrame/TabFrameDemo.java)
 
 # VolumeSlider
 Slider variant that has a volume slider visual. This is a wrapper around
@@ -168,7 +168,7 @@ volume.setShowVolumeIcon(true); // Shows a volume indicator icon that doubles as
 
 See [VolumeSlider](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/VolumeSlider.html)
 
-Demo: [SliderDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/slider/SliderDemo.java)
+Demo: [SliderDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/slider/SliderDemo.java)
 
 # SearchTextField & SearchTextFieldWithHistory
 Text fields that have a search field appearance. Additionally the search field with history has a popup menu that lists the previous searches. A search is performed by pressing `enter`.
@@ -204,7 +204,7 @@ class CustomSearchListener implements SearchListener {
 
 See [SearchTextField](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/text/SearchTextField.html), [SearchTextFieldWithHistory](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/text/SearchTextFieldWithHistory.html), [SearchEvent](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/text/SearchEvent.html)
 
-Demo: [TextFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/text/TextFieldDemo.java)
+Demo: [TextFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/text/TextFieldDemo.java)
 
 # QuickColorChooser
 A component that displays the currently selected color and opens a popup color chooser when pressed.
@@ -244,7 +244,7 @@ QuickColorChooser.attachToComponent(
 
 See [QuickColorChooser](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/color/QuickColorChooser.html)
 
-Demo: [ButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/ButtonDemo.java)
+Demo: [ButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/button/ButtonDemo.java)
 
 # LoadingIndicator
 Component that displays a loading animation.
@@ -262,7 +262,7 @@ indicator.setEnabled(false); // Hide the loading animation.
 
 See [LoadingIndicator](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/loading/LoadingIndicator.html)
 
-Demo: [LoadIndicatorDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/label/LoadIndicatorDemo.java)
+Demo: [LoadIndicatorDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/label/LoadIndicatorDemo.java)
 
 # HelpButton & HelpMenuItem
 Button and MenuItem that display a help icon.
@@ -277,7 +277,7 @@ HelpButton helpButton = new HelpButton();
 HelpMenuItem helpMenuItem = new HelpMenuItem("Help");
 ````
 
-Demo: [HelpButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/HelpButtonDemo.java)
+Demo: [HelpButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/button/HelpButtonDemo.java)
 
 # ScrollPopupMenu
 A popup menu that wraps its content in a scroll pane if the content size becomes too big.
