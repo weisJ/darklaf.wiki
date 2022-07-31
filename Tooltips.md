@@ -35,4 +35,4 @@ For example this is the result when using ``setAlignment(Alignment.NORTH)` in co
 
 ![Ignore Border North](https://github.com/weisJ/darklaf/wiki/tooltip_ignore_border_north.png)
 
-See: [`ToolTipContext`](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tooltip/ToolTipContext.html), [ToolTipDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/toolTip/ToolTipDemo.java)
+See: [`ToolTipContext`](https://javadoc.io/static/com.github.weisj/darklaf-core/2.1.1/com/github/weisj/darklaf/components/tooltip/ToolTipContext.html), [ToolTipDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/toolTip/ToolTipDemo.java)
