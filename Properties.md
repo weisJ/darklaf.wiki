@@ -46,15 +46,15 @@ By utilising the `DarkButtonUI.KEY_CORNER` and `DarkButtonUI.KEY_X_NEIGHBOUR` pr
 
 Some examples:
 
-Buttons laid out in a row ([GroupedButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/GroupedButtonDemo.java)):
+Buttons laid out in a row ([GroupedButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/button/GroupedButtonDemo.java)):
 
 ![Row buttons](https://github.com/weisJ/darklaf/wiki/grouped_buttons.png)
 
-Buttons laid out in a 3x3 grid ([GridButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/GridButtonsDemo.java)):
+Buttons laid out in a 3x3 grid ([GridButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/button/GridButtonsDemo.java)):
 
 ![Grid Buttons](https://github.com/weisJ/darklaf/wiki/grid_buttons.png)
 
-Demo:  [ButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/ButtonDemo.java), [GroupedButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/GroupedButtonDemo.java), [GridButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/GridButtonsDemo.java)
+Demo:  [ButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/button/ButtonDemo.java), [GroupedButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/button/GroupedButtonDemo.java), [GridButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/button/GridButtonsDemo.java)
 
 ## JToggleButton
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -67,7 +67,7 @@ Visuals for the `DarkToggleButtonUI.KEY_VARIANT` property:
 
 `DarkToggleButtonUI.KEY_VARIANT = DarkToggleButtonUI.VARIANT_SLIDER`
 
-Demo: [ToggleButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/ToggleButtonDemo.java), [GroupedButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/button/GroupedButtonDemo.java)
+Demo: [ToggleButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/button/ToggleButtonDemo.java), [GroupedButtonDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/button/GroupedButtonDemo.java)
 
 ## JSpinner
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -79,7 +79,7 @@ Visuals for the `DarkSpinnerUI.KEY_VARIANT` property:
 ![Default Spinner](https://github.com/weisJ/darklaf/wiki/spinner_normal.png)
 ![Plus/Minus Spinner](https://github.com/weisJ/darklaf/wiki/spinner_math.png)
 
-Demo: [SpinnerDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/spinner/SpinnerDemo.java)
+Demo: [SpinnerDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/spinner/SpinnerDemo.java)
 
 ## JSlider
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -94,7 +94,7 @@ Visuals for the `DarkSliderUI.KEY_VARIANT` and `DarkSliderUI.KEY_SHOW_VOLUME_ICO
 
 `DarkSliderUI.VARIANT_VOLUME + DarkSliderUI.KEY_SHOW_VOLUME_ICON=true`
 
-Demo: [SliderDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/slider/SliderDemo.java)
+Demo: [SliderDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/slider/SliderDemo.java)
 
 ## JTextComponent
 Any component that inherits from `JTextComponent` can use these properties.
@@ -129,7 +129,7 @@ Visuals for the `DarkTextUI.KEY_DEFAULT_TEXT` property:
 
 ![Default text](https://user-images.githubusercontent.com/31143295/80631750-82881b80-8a56-11ea-83dd-1655aab25e3b.gif)
 
-Demo: [TextFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/text/TextFieldDemo.java), [PasswordFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/text/PasswordFieldDemo.java), [TextAreaDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/text/TextAreaDemo.java), [TextPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/text/TextPaneDemo.java), [EditorPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/text/EditorPaneDemo.java)
+Demo: [TextFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/text/TextFieldDemo.java), [PasswordFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/text/PasswordFieldDemo.java), [TextAreaDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/text/TextAreaDemo.java), [TextPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/text/TextPaneDemo.java), [EditorPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/text/EditorPaneDemo.java)
 
 ## JTextField
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -144,7 +144,7 @@ Visuals for the `DarkTextFieldUI.KEY_VARIANT`, `DarkTextFieldUI.VARIANT_SEARCH` 
 
 `DarkTextFieldUI.KEY_SHOW_CLEAR` and `DarkTextFieldUI.KEY_VARIANT` are true in both images. For the bottom picture `DarkTextField.KEY_FIND_POPUP` is specified with a valid `JPopupMenu`.
 
-Demo: [TextFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/text/TextFieldDemo.java)
+Demo: [TextFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/text/TextFieldDemo.java)
 
 ## JPasswordField
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -157,7 +157,7 @@ Visuals for `DarkPasswordFieldUI.KEY_SHOW_VIEW_BUTTON`:
 
 From top to bottom: `false`, `true`
 
-Demo: [PasswordFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/text/PasswordFieldDemo.java)
+Demo: [PasswordFieldDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/text/PasswordFieldDemo.java)
 
 ## JProgressBar
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -171,7 +171,7 @@ Visuals for the `DarkProgressBarUI.KEY_PASSED` and `DarkProgressBarUI.KEY_FAILED
 
 `DarkProgressBarUI.KEY_PASSED, DarkProgressBarUI.KEY_FAILED` from top to bottom: `false, false`, `true, true`, `true, false`, `false, false (indeterminate)`, `false, true (indeterminate)`, `true, false (indeterminate)`
 
-Demo: [ProgressBarDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/progressBar/ProgressBarDemo.java)
+Demo: [ProgressBarDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/progressBar/ProgressBarDemo.java)
 
 ## JSplitPane
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -186,7 +186,7 @@ From left to right: `DarkSplitPaneUI.STYLE_GRIP`, `DarkSplitPaneUI.STYLE_GRIP_BO
 
 ## JTabbedPane
 
-Demo: [TabbedPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/tabbedPane/TabbedPaneDemo.java)
+Demo: [TabbedPaneDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/tabbedPane/TabbedPaneDemo.java)
 
 ## JToolTip
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -206,7 +206,7 @@ From top to bottom: `DarkTooltipUI.VARIANT_BALLOON`, `DarkTooltipUI.VARIANT_PLAI
 
 Further information about the tooltip API can be found [here](https://github.com/weisJ/darklaf/wiki/Tooltips#tooltip-api).
 
-Demo: [ToolTipDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/toolTip/ToolTipDemo.java)
+Demo: [ToolTipDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/toolTip/ToolTipDemo.java)
 
 ## JTable
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -215,14 +215,14 @@ Demo: [ToolTipDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/j
 | `DarkTableUI.KEY_RENDER_BOOLEAN_AS_CHECKBOX` | `boolean` | `true`, `false` | `true` | If true `boolean` values will be rendered as a check box. |
 | `DarkTableUI.KEY_BOOLEAN_RENDER_TYPE` | `String` | `DarkTableUI.RENDER_TYPE_CHECKBOX`, `DarkTableUI.RENDER_TYPE_RADIOBUTTON` | `DarkTableUI.RENDER_TYPE_CHECKBOX` | If `DarkTableUI.KEY_RENDER_BOOLEAN_AS_CHECKBOX` is `true` this specifies the used renderer. Either a checkbox or a radiobutton. |
 
-Demo: [TableDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/table/TableDemo.java)
+Demo: [TableDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/table/TableDemo.java)
 
 ## JList
 | Property | ValueType | Possible Value | Default Value | Effect |
 |:--------:|:---------:|:--------------:|:-------------:|:------:|
 | `DarkListUI.KEY_ALTERNATE_ROW_COLOR` | `boolean` | `true`, `false` | `false`, (macOS: `true`) | If true the row color is alternated. This only works in `VERTICAL`, `VERTICAL_WRAP` or `HORIZONTAL_WRAP` layout mode.  |
 
-Demo: [ListDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/list/ListDemo.java)
+Demo: [ListDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/list/ListDemo.java)
 
 ## JTree
 | Property | ValueType | Possible Value | Default Value | Effect |
@@ -238,7 +238,7 @@ Visuals for the `DarkTreeUI.KEY_LINE_STYLE` property:
 
 From left to right `DarkTreeUI.STYLE_NONE`, `DarkTreeUI.STYLE_LINE`, `DarkTreeUI.STYLE_DASHED`.
 
-Demo: [TreeDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/ui/tree/TreeDemo.java)
+Demo: [TreeDemo](https://github.com/weisJ/darklaf/blob/master/core/src/test/java/com/github/weisj/darklaf/ui/tree/TreeDemo.java)
 
 ## JRootPane
 | Property | ValueType | Possible Value | Default Value | Effect |
